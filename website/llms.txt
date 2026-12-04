@@ -2,7 +2,7 @@
 
 > A curated list of copy-paste AI coding-agent prompts for developers: disciplined workflows that verify, don't guess.
 
-159 prompts across 15 categories, generated from the prompt files in github.com/shauryagangrade/awesome-ai-prompts (MIT licensed). Each prompt page carries the full prompt block ready to paste into an AI coding agent.
+160 prompts across 15 categories, generated from the prompt files in github.com/shauryagangrade/awesome-ai-prompts (MIT licensed). Each prompt page carries the full prompt block ready to paste into an AI coding agent.
 
 ## Site
 
@@ -23,7 +23,7 @@
 - [mobile-dev](https://awesome-ai-prompts.vercel.app/category/mobile-dev): 8 prompts
 - [research](https://awesome-ai-prompts.vercel.app/category/research): 6 prompts
 - [security-performance](https://awesome-ai-prompts.vercel.app/category/security-performance): 14 prompts
-- [system-and-exploration](https://awesome-ai-prompts.vercel.app/category/system-and-exploration): 5 prompts
+- [system-and-exploration](https://awesome-ai-prompts.vercel.app/category/system-and-exploration): 6 prompts
 - [system-design](https://awesome-ai-prompts.vercel.app/category/system-design): 7 prompts
 - [testing-quality](https://awesome-ai-prompts.vercel.app/category/testing-quality): 10 prompts
 
@@ -206,6 +206,7 @@
 
 - [dead code detection](https://awesome-ai-prompts.vercel.app/prompt/system-and-exploration/dead-code-detection): Copy-paste the block below into any AI coding agent to find code that nothing uses: unused exports, unreferenced files, orphaned configs, and unreachable...
 - [dependency graph analysis](https://awesome-ai-prompts.vercel.app/prompt/system-and-exploration/dependency-graph): Copy-paste the block below into any AI coding agent to build the internal dependency graph of a codebase. The goal is to map dependencies, detect cycles...
+- [Drive space investigator (lightweight)](https://awesome-ai-prompts.vercel.app/prompt/system-and-exploration/drive-space-investigator-lite): Paste this entire prompt into your agent. This lightweight version covers the essentials for quick disk space investigation with read-only constraints...
 - [Drive space investigator (read-only)](https://awesome-ai-prompts.vercel.app/prompt/system-and-exploration/drive-space-investigator): Paste this entire prompt into your agent. This heavy-format spec is for investigating near-capacity disks with strict read-only constraints and...
 - [entrypoints discovery](https://awesome-ai-prompts.vercel.app/prompt/system-and-exploration/entrypoints-discovery): Copy-paste the block below into any AI coding agent to list every way a codebase actually starts: servers, CLIs, workers, scheduled jobs, migrations, and...
 - [impact analysis](https://awesome-ai-prompts.vercel.app/prompt/system-and-exploration/impact-analysis): Copy-paste the block below into any AI coding agent to trace the blast radius of a planned change before anything is edited - every module, contract...

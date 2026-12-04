@@ -324,7 +324,7 @@ described above.
 - [Frontend & UI](#frontend--ui) (13) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
 - [Data & AI](#data--ai) (13) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
 - [Mobile development](#mobile-development) (8) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
-- [System & Exploration](#system--exploration) (5) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
+- [System & Exploration](#system--exploration) (6) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
 - [Research](#research) (6) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
 
 ## Contributing to this repo
@@ -517,6 +517,7 @@ described above.
 ## System & Exploration
 
 - [drive-space-investigator-prompt.md](system-and-exploration/drive-space-investigator-prompt.md) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px"> - Strictly read-only drive space investigator that scans near-capacity disks, finds largest files and waste/regenerable items, and produces a comprehensive, review-only report.
+- [drive-space-investigator-lite-prompt.md](system-and-exploration/drive-space-investigator-lite-prompt.md) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px"> - Lightweight read-only drive space investigator for quick scans: confirm scope, find largest files and regenerable waste, and produce a concise report.
 - [dead-code-detection-prompt.md](system-and-exploration/dead-code-detection-prompt.md) - find dead code with proof: tool output as candidates only, reference search recorded, dynamic use ruled out before deletion.
 - [entrypoints-discovery-prompt.md](system-and-exploration/entrypoints-discovery-prompt.md) - discover runtime entrypoints: servers, CLIs, workers, scheduled jobs, environment/config requirements, connection mapping.
 - [impact-analysis-prompt.md](system-and-exploration/impact-analysis-prompt.md) - evaluate change impact before applying: scope, affected paths, risk, verification plan, rollback criteria.

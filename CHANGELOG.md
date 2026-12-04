@@ -18,6 +18,7 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Add `research/competitive-analysis-prompt.md` - compare competing tools with version-pinned primary evidence and a decision matrix.
 - Add `research/experiment-design-prompt.md` - turn a question into a reproducible experiment with a falsifiable hypothesis and honest reporting.
 - Add `research/dataset-discovery-prompt.md` - spec prompt to mine research papers for fitting datasets, download the actual files, and write a no-fluff `.md` analysis of each.
+- Add `system-and-exploration/drive-space-investigator-lite-prompt.md` - lightweight read-only drive space investigator: confirm scope, find the largest files and regenerable waste, and produce a concise report.
 
 ## [0.8.0] - 2026-11-15
 
