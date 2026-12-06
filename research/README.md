@@ -19,6 +19,7 @@ Back to the [main index](../README.md#research) or browse
 - [competitive-analysis-prompt.md](competitive-analysis-prompt.md) - compare competing tools with version-pinned primary evidence and a decision matrix.
 - [experiment-design-prompt.md](experiment-design-prompt.md) - turn a question into a reproducible experiment with a falsifiable hypothesis and honest reporting.
 - [dataset-discovery-prompt.md](dataset-discovery-prompt.md) <img src="../docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px"> - mine research papers for fitting datasets, download the actual files, and write a no-fluff `.md` analysis of each.
+- [reproducibility-audit-prompt.md](reproducibility-audit-prompt.md) <img src="../docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px"> - check whether a paper's headline result reproduces: logged environment and commands, and every divergence classified.
 
 ## Adding a prompt here
 
