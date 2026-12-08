@@ -2,7 +2,7 @@
 
 > A curated list of copy-paste AI coding-agent prompts for developers: disciplined workflows that verify, don't guess.
 
-161 prompts across 15 categories, generated from the prompt files in github.com/shauryagangrade/awesome-ai-prompts (MIT licensed). Each prompt page carries the full prompt block ready to paste into an AI coding agent.
+162 prompts across 15 categories, generated from the prompt files in github.com/shauryagangrade/awesome-ai-prompts (MIT licensed). Each prompt page carries the full prompt block ready to paste into an AI coding agent.
 
 ## Site
 
@@ -21,7 +21,7 @@
 - [frontend-ui](https://awesome-ai-prompts.vercel.app/category/frontend-ui): 13 prompts
 - [git-github](https://awesome-ai-prompts.vercel.app/category/git-github): 14 prompts
 - [mobile-dev](https://awesome-ai-prompts.vercel.app/category/mobile-dev): 8 prompts
-- [research](https://awesome-ai-prompts.vercel.app/category/research): 7 prompts
+- [research](https://awesome-ai-prompts.vercel.app/category/research): 8 prompts
 - [security-performance](https://awesome-ai-prompts.vercel.app/category/security-performance): 14 prompts
 - [system-and-exploration](https://awesome-ai-prompts.vercel.app/category/system-and-exploration): 6 prompts
 - [system-design](https://awesome-ai-prompts.vercel.app/category/system-design): 7 prompts
@@ -178,6 +178,7 @@
 
 ### research
 
+- [citation chain mapping](https://awesome-ai-prompts.vercel.app/prompt/research/citation-chain-mapping): Copy-paste the block below into any AI coding agent to map how a paper or topic connects to the work around it: references backward, citations forward...
 - [competitive analysis](https://awesome-ai-prompts.vercel.app/prompt/research/competitive-analysis): Copy-paste the block below into any AI coding agent to research competing tools or libraries and produce an evidence-backed comparison you can decide...
 - [dataset discovery and analysis](https://awesome-ai-prompts.vercel.app/prompt/research/dataset-discovery): Paste this entire prompt into your agent when you need real datasets, not a list of suggestions: it searches the literature, downloads the files, and...
 - [experiment design](https://awesome-ai-prompts.vercel.app/prompt/research/experiment-design): Copy-paste the block below into any AI coding agent to turn a question into a reproducible experiment with an honest measurement and reporting plan...
