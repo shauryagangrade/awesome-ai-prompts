@@ -21,6 +21,7 @@ Back to the [main index](../README.md#research) or browse
 - [dataset-discovery-prompt.md](dataset-discovery-prompt.md) <img src="../docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px"> - mine research papers for fitting datasets, download the actual files, and write a no-fluff `.md` analysis of each.
 - [citation-chain-mapping-prompt.md](citation-chain-mapping-prompt.md) - map how a paper connects to its field: bounded backward and forward citation chains with a verified source for every edge.
 - [related-work-section-prompt.md](related-work-section-prompt.md) - draft a related-work section from opened sources: a taxonomy, a positioning statement, and a citation audit.
+- [reproducibility-audit-prompt.md](reproducibility-audit-prompt.md) <img src="../docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px"> - check whether a paper's headline result reproduces: logged environment and commands, and every divergence classified.
 
 ## Adding a prompt here
 

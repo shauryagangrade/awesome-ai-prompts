@@ -21,6 +21,7 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Add `system-and-exploration/drive-space-investigator-lite-prompt.md` - lightweight read-only drive space investigator: confirm scope, find the largest files and regenerable waste, and produce a concise report.
 - Add `research/citation-chain-mapping-prompt.md` - map how a paper connects to its field: bounded backward and forward citation chains with a verified source for every edge.
 - Add `research/related-work-section-prompt.md` - draft a related-work section from opened sources: a taxonomy, a positioning statement, and a citation audit.
+- Add `research/reproducibility-audit-prompt.md` - spec prompt to check whether a paper's headline result reproduces: logged environment and commands, and every divergence classified.
 
 ## [0.8.0] - 2026-11-15
 
