@@ -20,6 +20,7 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Add `research/dataset-discovery-prompt.md` - spec prompt to mine research papers for fitting datasets, download the actual files, and write a no-fluff `.md` analysis of each.
 - Add `system-and-exploration/drive-space-investigator-lite-prompt.md` - lightweight read-only drive space investigator: confirm scope, find the largest files and regenerable waste, and produce a concise report.
 - Add `research/citation-chain-mapping-prompt.md` - map how a paper connects to its field: bounded backward and forward citation chains with a verified source for every edge.
+- Add `research/related-work-section-prompt.md` - draft a related-work section from opened sources: a taxonomy, a positioning statement, and a citation audit.
 
 ## [0.8.0] - 2026-11-15
 

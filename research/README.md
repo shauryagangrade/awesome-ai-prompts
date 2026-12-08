@@ -20,6 +20,7 @@ Back to the [main index](../README.md#research) or browse
 - [experiment-design-prompt.md](experiment-design-prompt.md) - turn a question into a reproducible experiment with a falsifiable hypothesis and honest reporting.
 - [dataset-discovery-prompt.md](dataset-discovery-prompt.md) <img src="../docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px"> - mine research papers for fitting datasets, download the actual files, and write a no-fluff `.md` analysis of each.
 - [citation-chain-mapping-prompt.md](citation-chain-mapping-prompt.md) - map how a paper connects to its field: bounded backward and forward citation chains with a verified source for every edge.
+- [related-work-section-prompt.md](related-work-section-prompt.md) - draft a related-work section from opened sources: a taxonomy, a positioning statement, and a citation audit.
 
 ## Adding a prompt here
 
