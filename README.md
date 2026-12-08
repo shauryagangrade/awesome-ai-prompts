@@ -325,7 +325,7 @@ described above.
 - [Data & AI](#data--ai) (13) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
 - [Mobile development](#mobile-development) (8) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
 - [System & Exploration](#system--exploration) (6) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
-- [Research](#research) (6) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
+- [Research](#research) (7) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px">
 
 ## Contributing to this repo
 
@@ -531,3 +531,4 @@ described above.
 - [competitive-analysis-prompt.md](research/competitive-analysis-prompt.md) - compare competing tools with version-pinned primary evidence and a decision matrix.
 - [experiment-design-prompt.md](research/experiment-design-prompt.md) - turn a question into a reproducible experiment with a falsifiable hypothesis and honest reporting.
 - [dataset-discovery-prompt.md](research/dataset-discovery-prompt.md) <img src="docs/media/spec-badge.svg" alt="spec" style="vertical-align:-3px"> - mine research papers for fitting datasets, download the actual files, and write a no-fluff `.md` analysis of each.
+- [citation-chain-mapping-prompt.md](research/citation-chain-mapping-prompt.md) - map how a paper connects to its field: bounded backward and forward citation chains with a verified source for every edge.
